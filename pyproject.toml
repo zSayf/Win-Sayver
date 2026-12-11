@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=78.1.1", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "win_sayver_poc/test_basic.py"]
+pythonpath = ["win_sayver_poc"]
+qt_api = "pyqt6"
+addopts = "-ra"
+
+[tool.coverage.run]
+source = ["win_sayver_poc"]
+omit = ["*/venv/*", "*/test_basic.py", "*/main_gui_backup.py"]
+
+[tool.coverage.report]
+skip_empty = true

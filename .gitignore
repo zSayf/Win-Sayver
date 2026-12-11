@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+build/
+dist/
+release/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.repair-backup/
+.env*
+
+# Local release workflow
+release/
+.repair-backup/
+.specify/
+.agents/
+.qoder/
+CLAUDE.md
+WinSayver-v*.zip
+anti-slop/backup-*/
+.env*
+
+# The PyInstaller spec is source, not generated
+!WinSayver.spec
